@@ -1,6 +1,6 @@
 {
   "since": "monthly",
-  "generatedAt": "2026-11-29T07:06:20.030Z",
+  "generatedAt": "2026-11-30T07:55:15.494Z",
   "source": "https://github.com/trending?since=monthly",
   "count": 19,
   "items": [
@@ -10,9 +10,9 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 83181,
-      "forks": 14645,
-      "gained": 52086,
+      "stars": 84325,
+      "forks": 14773,
+      "gained": 52556,
       "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
-      "stars": 90068,
-      "forks": 2554,
-      "gained": 44500,
+      "stars": 90982,
+      "forks": 2584,
+      "gained": 43076,
       "descriptionZh": "在 dsh 中安装此插件即可，无需登录、注册或填写 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，完全免费且不限量。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 79739,
-      "forks": 5417,
-      "gained": 28876,
+      "stars": 80246,
+      "forks": 5461,
+      "gained": 27928,
       "descriptionZh": "用于多阶段安全审计的编码 Agent 技能，发现结果可独立验证且机器可读"
     },
     {
@@ -43,9 +43,9 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 118642,
-      "forks": 7107,
-      "gained": 27494,
+      "stars": 119154,
+      "forks": 7140,
+      "gained": 24980,
       "descriptionZh": "为你的编码 Agent 设计词汇。用 polish 和 bolder 引导，用 critique 和 audit 审查，在 AI 垃圾上线前拦截。"
     },
     {
@@ -54,43 +54,43 @@
       "url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 119030,
-      "forks": 13575,
-      "gained": 24113,
+      "stars": 119405,
+      "forks": 13610,
+      "gained": 24380,
       "descriptionZh": "通过用户名跨社交网络追踪社交媒体账号"
     },
     {
       "rank": 6,
-      "repo": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "stars": 28887,
-      "forks": 4102,
-      "gained": 23013,
-      "descriptionZh": "开源 Grok Bot 替代方案，配备可供机器人使用的虚拟机"
-    },
-    {
-      "rank": 7,
-      "repo": "Nutlope/hallmark",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 62631,
-      "forks": 3457,
-      "gained": 22657,
-      "descriptionZh": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路化设计技能。"
-    },
-    {
-      "rank": 8,
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 27614,
-      "forks": 2859,
-      "gained": 21662,
+      "stars": 29080,
+      "forks": 2971,
+      "gained": 22883,
       "descriptionZh": "Claude Code 技能包，用于漏洞挖掘与外部红队工作——85 个技能、16 个斜杠命令、681 个披露报告模式，覆盖 24 个核心漏洞类别，另含企业身份与基础设施攻击矩阵。"
+    },
+    {
+      "rank": 7,
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars": 29175,
+      "forks": 4148,
+      "gained": 22104,
+      "descriptionZh": "开源 Grok Bot 替代方案，配备可供机器人使用的虚拟机"
+    },
+    {
+      "rank": 8,
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars": 63189,
+      "forks": 3505,
+      "gained": 21544,
+      "descriptionZh": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路化设计技能。"
     },
     {
       "rank": 9,
@@ -98,9 +98,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 43002,
-      "forks": 3952,
-      "gained": 18815,
+      "stars": 43438,
+      "forks": 3990,
+      "gained": 18389,
       "descriptionZh": "汇集你付费的所有套餐——Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等——在任意 Agent 中使用：Claude Code、Codex、Claude Desktop……一个用尽，下一个接替。"
     },
     {
@@ -109,9 +109,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 202034,
-      "forks": 23643,
-      "gained": 17984,
+      "stars": 202476,
+      "forks": 23700,
+      "gained": 18120,
       "descriptionZh": "Agent Skills 的公开仓库"
     },
     {
@@ -120,9 +120,9 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 92229,
-      "forks": 8607,
-      "gained": 17828,
+      "stars": 92921,
+      "forks": 8690,
+      "gained": 17617,
       "descriptionZh": "开源 AI 视频编辑器：可剪辑自有素材，或用 Claude Code、Codex 或免费 Studio 应用创作和重制任意视频。写 HTML，渲染 MP4。由 HeyGen 出品。"
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars": 120500,
-      "forks": 10479,
-      "gained": 17127,
+      "stars": 120720,
+      "forks": 10503,
+      "gained": 16982,
       "descriptionZh": "为每个 Agent 提供跨会话持久上下文——捕获 Agent 会话中的所有操作，用 AI 压缩，并将相关上下文注入后续会话。支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等"
     },
     {
@@ -142,32 +142,32 @@
       "url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
       "language": "Python",
-      "stars": 64091,
-      "forks": 7734,
-      "gained": 17009,
+      "stars": 64395,
+      "forks": 7761,
+      "gained": 15346,
       "descriptionZh": "DeepTutor：终身个性化辅导。https://deeptutor.info/"
     },
     {
       "rank": 14,
-      "repo": "AgriciDaniel/claude-seo",
-      "url": "https://github.com/AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-      "language": "Python",
-      "stars": 33144,
-      "forks": 3998,
-      "gained": 10084,
-      "descriptionZh": "Claude Code 通用 SEO 技能。含 26 个子技能与 19 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、Agent 就绪、外链、本地 SEO、电商、国际 SEO、Google API 及 PDF/Excel 报告。"
-    },
-    {
-      "rank": 15,
       "repo": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 54530,
-      "forks": 3798,
-      "gained": 9856,
+      "stars": 54699,
+      "forks": 3813,
+      "gained": 9951,
       "descriptionZh": "面向 AI Agent 的浏览器自动化 CLI"
+    },
+    {
+      "rank": 15,
+      "repo": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+      "language": "Python",
+      "stars": 33388,
+      "forks": 4028,
+      "gained": 9620,
+      "descriptionZh": "Claude Code 通用 SEO 技能。含 26 个子技能与 19 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、Agent 就绪、外链、本地 SEO、电商、国际 SEO、Google API 及 PDF/Excel 报告。"
     },
     {
       "rank": 16,
@@ -175,9 +175,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12391,
-      "forks": 1023,
-      "gained": 9025,
+      "stars": 12789,
+      "forks": 1035,
+      "gained": 8756,
       "descriptionZh": "面向编码 Agent 的本地视频编辑器：42 个 FFmpeg 工具，提供机器可读契约与 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。"
     },
     {
@@ -186,9 +186,9 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars": 10199,
-      "forks": 1684,
-      "gained": 6628,
+      "stars": 10483,
+      "forks": 1718,
+      "gained": 6697,
       "descriptionZh": "十三个运行 Instagram 账号的 Claude 技能：基于 26 个评分钩子公式的 Reels、爆款研究技能、文案检查器和人性化工具。免费，MIT。"
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 15596,
-      "forks": 1487,
-      "gained": 5859,
+      "stars": 15752,
+      "forks": 1437,
+      "gained": 5980,
       "descriptionZh": "用于跟进并掌控 Agent 的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，一键将所有反馈发送给 Agent。"
     },
     {
@@ -208,9 +208,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13985,
-      "forks": 1713,
-      "gained": 5210,
+      "stars": 14525,
+      "forks": 1760,
+      "gained": 5529,
       "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
     }
   ]

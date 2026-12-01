@@ -1,6 +1,6 @@
 {
   "since": "weekly",
-  "generatedAt": "2026-11-30T07:55:14.098Z",
+  "generatedAt": "2026-12-01T15:50:30.470Z",
   "source": "https://github.com/trending?since=weekly",
   "count": 15,
   "items": [
@@ -10,9 +10,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 77738,
-      "forks": 6980,
-      "gained": 4898,
+      "stars": 78711,
+      "forks": 7118,
+      "gained": 4887,
       "descriptionZh": "AI Agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题，然后综合出有依据的摘要"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12789,
-      "forks": 1035,
-      "gained": 3016,
+      "stars": 13289,
+      "forks": 1058,
+      "gained": 2904,
       "descriptionZh": "面向编码 Agent 的本地视频编辑器：42 个 FFmpeg 工具，提供机器可读契约与 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14525,
-      "forks": 1760,
-      "gained": 2387,
+      "stars": 15147,
+      "forks": 1816,
+      "gained": 2555,
       "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
     },
     {
@@ -43,9 +43,9 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 5368,
-      "forks": 787,
-      "gained": 2065,
+      "stars": 5872,
+      "forks": 848,
+      "gained": 2264,
       "descriptionZh": "开源个人 Agent，自带电脑。它追发票、准备通话、在真实网站上取消试用，行动前先询问。由 n8n 打造，运行在你的机器上，使用你选择的模型。"
     },
     {
@@ -54,65 +54,65 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57332,
-      "forks": 4666,
-      "gained": 1958,
+      "stars": 57663,
+      "forks": 4653,
+      "gained": 1889,
       "descriptionZh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。"
     },
     {
       "rank": 6,
-      "repo": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 33968,
-      "forks": 2651,
-      "gained": 1803,
-      "descriptionZh": "一个完全可定制且面向 Agent 的开源设计系统"
-    },
-    {
-      "rank": 7,
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "stars": 11831,
-      "forks": 817,
-      "gained": 1662,
-      "descriptionZh": "让你的编码 Agent 紧跟最新 Web 最佳实践"
-    },
-    {
-      "rank": 8,
       "repo": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 55146,
-      "forks": 3921,
-      "gained": 1465,
+      "stars": 55527,
+      "forks": 3939,
+      "gained": 1722,
       "descriptionZh": "教你的 Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式。"
     },
     {
-      "rank": 9,
-      "repo": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "rank": 7,
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 15752,
-      "forks": 1437,
-      "gained": 1370,
-      "descriptionZh": "用于跟进并掌控 Agent 的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，一键将所有反馈发送给 Agent。"
+      "stars": 34270,
+      "forks": 2667,
+      "gained": 1655,
+      "descriptionZh": "一个完全可定制且面向 Agent 的开源设计系统"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars": 12182,
+      "forks": 798,
+      "gained": 1547,
+      "descriptionZh": "让你的编码 Agent 紧跟最新 Web 最佳实践"
+    },
+    {
+      "rank": 9,
       "repo": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9136,
-      "forks": 1555,
-      "gained": 1220,
+      "stars": 9322,
+      "forks": 1545,
+      "gained": 1300,
       "descriptionZh": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
+    },
+    {
+      "rank": 10,
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 16016,
+      "forks": 1413,
+      "gained": 1258,
+      "descriptionZh": "用于跟进并掌控 Agent 的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，一键将所有反馈发送给 Agent。"
     },
     {
       "rank": 11,
@@ -120,32 +120,32 @@
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": 18490,
-      "forks": 1589,
-      "gained": 1190,
+      "stars": 18679,
+      "forks": 1596,
+      "gained": 1105,
       "descriptionZh": "面向所有人（也由所有人共建）的个人财务应用"
     },
     {
       "rank": 12,
-      "repo": "dream-num/univer",
-      "url": "https://github.com/dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "stars": 32186,
-      "forks": 2857,
-      "gained": 1068,
-      "descriptionZh": "使用 Univer Office SDK 构建你自己的 AI 办公套件。为人和 AI Agent 带来编辑、计算、协作与文件处理能力，基于可扩展的开源内核。"
-    },
-    {
-      "rank": 13,
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 59880,
-      "forks": 4838,
-      "gained": 1061,
+      "stars": 60062,
+      "forks": 4846,
+      "gained": 1006,
       "descriptionZh": "面向编码 Agent 的 Chrome DevTools"
+    },
+    {
+      "rank": 13,
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "stars": 32304,
+      "forks": 2852,
+      "gained": 975,
+      "descriptionZh": "使用 Univer Office SDK 构建你自己的 AI 办公套件。为人和 AI Agent 带来编辑、计算、协作与文件处理能力，基于可扩展的开源内核。"
     },
     {
       "rank": 14,
@@ -153,9 +153,9 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22201,
-      "forks": 2137,
-      "gained": 1035,
+      "stars": 22356,
+      "forks": 2112,
+      "gained": 947,
       "descriptionZh": "AG-UI：Agent 与用户交互协议，将 Agent 引入前端应用。"
     },
     {
@@ -164,9 +164,9 @@
       "url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2666,
-      "forks": 214,
-      "gained": 251,
+      "stars": 2717,
+      "forks": 216,
+      "gained": 259,
       "descriptionZh": "在任何 Apple Watch 设备上启用 Hermès 表盘"
     }
   ]

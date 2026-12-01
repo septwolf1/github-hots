@@ -1,6 +1,6 @@
 {
   "since": "daily",
-  "generatedAt": "2026-11-30T07:55:13.044Z",
+  "generatedAt": "2026-12-01T15:50:29.042Z",
   "source": "https://github.com/trending?since=daily",
   "count": 16,
   "items": [
@@ -10,9 +10,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 29080,
-      "forks": 2971,
-      "gained": 1221,
+      "stars": 31181,
+      "forks": 3170,
+      "gained": 1590,
       "descriptionZh": "Claude Code 技能包，用于漏洞挖掘与外部红队工作——85 个技能、16 个斜杠命令、681 个披露报告模式，覆盖 24 个核心漏洞类别，另含企业身份与基础设施攻击矩阵。"
     },
     {
@@ -21,109 +21,109 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 330154,
-      "forks": 29420,
-      "gained": 826,
+      "stars": 331458,
+      "forks": 29560,
+      "gained": 1020,
       "descriptionZh": "一个行之有效的 Agent 技能框架与软件开发方法论。"
     },
     {
       "rank": 3,
-      "repo": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars": 9355,
-      "forks": 772,
-      "gained": 715,
-      "descriptionZh": "规避 App Store 和 Google Play 常见拒审。开放手册与提交前防护，含 128 个已记录拒审模式及修复、隐私清单与数据安全核查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法），以及面向 AI 编码 Agent 的技能。"
-    },
-    {
-      "rank": 4,
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "language": "TypeScript",
-      "stars": 213215,
-      "forks": 11330,
-      "gained": 655,
-      "descriptionZh": "为你的 Agent 提供更智能的知识基础设施。通过单一 API 搜索、抓取并访问 550+ 数据提供商。"
-    },
-    {
-      "rank": 5,
-      "repo": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "stars": 68426,
-      "forks": 6360,
-      "gained": 622,
-      "descriptionZh": "CLI-Anything：让所有软件成为 Agent 原生——CLI-Hub：https://clianything.cc/"
-    },
-    {
-      "rank": 6,
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "stars": 21434,
-      "forks": 1456,
-      "gained": 614,
-      "descriptionZh": "你唯一需要的下载器。下载器的集大成者。"
-    },
-    {
-      "rank": 7,
-      "repo": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 18963,
-      "forks": 2707,
-      "gained": 557,
-      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": 8,
-      "repo": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "language": "Python",
-      "stars": 77738,
-      "forks": 6980,
-      "gained": 552,
-      "descriptionZh": "AI Agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题，然后综合出有依据的摘要"
-    },
-    {
-      "rank": 9,
       "repo": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 75726,
-      "forks": 5215,
-      "gained": 530,
+      "stars": 76938,
+      "forks": 5362,
+      "gained": 893,
       "descriptionZh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。52 种图表类型。自包含 HTML + SVG。无阴影。拒绝 Mermaid 式粗糙。"
     },
     {
-      "rank": 10,
-      "repo": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "stars": 80519,
-      "forks": 6010,
-      "gained": 458,
-      "descriptionZh": "不止于 Notion 和 Miro。AFFiNE（读作 [ə‘fain]）是新一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制、开箱即用。"
+      "rank": 4,
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 22522,
+      "forks": 1576,
+      "gained": 826,
+      "descriptionZh": "你唯一需要的下载器。下载器的集大成者。"
     },
     {
-      "rank": 11,
+      "rank": 5,
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 214253,
+      "forks": 11407,
+      "gained": 814,
+      "descriptionZh": "Firecrawl 是让 Agent 更智能的知识基础设施，将 Agent 连接至网络，并接入 Alexandria 资源库。"
+    },
+    {
+      "rank": 6,
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 20031,
+      "forks": 2856,
+      "gained": 796,
+      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+    },
+    {
+      "rank": 7,
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 78711,
+      "forks": 7118,
+      "gained": 754,
+      "descriptionZh": "AI Agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题，然后综合出有依据的摘要"
+    },
+    {
+      "rank": 8,
       "repo": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 73246,
-      "forks": 9676,
-      "gained": 353,
+      "stars": 74168,
+      "forks": 9836,
+      "gained": 696,
       "descriptionZh": "两小时从 0 训出你的 64M 大模型。"
+    },
+    {
+      "rank": 9,
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 69251,
+      "forks": 6491,
+      "gained": 617,
+      "descriptionZh": "CLI-Anything：让所有软件成为 Agent 原生——CLI-Hub：https://clianything.cc/"
+    },
+    {
+      "rank": 10,
+      "repo": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 10066,
+      "forks": 848,
+      "gained": 569,
+      "descriptionZh": "规避 App Store 和 Google Play 常见拒审。开放手册与提交前防护，含 128 个已记录拒审模式及修复、隐私清单与数据安全核查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法），以及面向 AI 编码 Agent 的技能。"
+    },
+    {
+      "rank": 11,
+      "repo": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 81155,
+      "forks": 6095,
+      "gained": 489,
+      "descriptionZh": "不止于 Notion 和 Miro。AFFiNE（读作 [ə‘fain]）是新一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制、开箱即用。"
     },
     {
       "rank": 12,
@@ -131,9 +131,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14525,
-      "forks": 1760,
-      "gained": 332,
+      "stars": 15147,
+      "forks": 1816,
+      "gained": 468,
       "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
     },
     {
@@ -142,9 +142,9 @@
       "url": "https://github.com/Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 16808,
-      "forks": 2281,
-      "gained": 309,
+      "stars": 17219,
+      "forks": 2364,
+      "gained": 316,
       "descriptionZh": "面向 CI/CD 可靠性的开源 Agent。"
     },
     {
@@ -153,9 +153,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 20465,
-      "forks": 2393,
-      "gained": 175,
+      "stars": 20774,
+      "forks": 2459,
+      "gained": 231,
       "descriptionZh": "Cursor 插件规范与官方插件。"
     },
     {
@@ -164,9 +164,9 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13212,
-      "forks": 3937,
-      "gained": 101,
+      "stars": 13417,
+      "forks": 4009,
+      "gained": 165,
       "descriptionZh": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包"
     },
     {
@@ -175,9 +175,9 @@
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 33916,
-      "forks": 8601,
-      "gained": 94,
+      "stars": 34109,
+      "forks": 8673,
+      "gained": 145,
       "descriptionZh": "NGINX 开源官方仓库。"
     }
   ]

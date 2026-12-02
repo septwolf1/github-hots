@@ -218,5 +218,7 @@
   "15f95a7bef0e044e": "汇集你付费的所有套餐——Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等——在任意 Agent 中使用：Claude Code、Codex、Claude Desktop……一个用尽，下一个接替。",
   "572f44a05a7ddd50": "规避 App Store 和 Google Play 常见拒审。开放手册与提交前防护，含 128 个已记录拒审模式及修复、隐私清单与数据安全核查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法），以及面向 AI 编码 Agent 的技能。",
   "405fff48397a7abb": "Firecrawl 是让 Agent 更智能的知识基础设施，将 Agent 连接至网络，并接入 Alexandria 资源库。",
-  "dd62b949c1b9a6aa": "Claude Code 通用 SEO 技能：29 个子技能与 20 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、Agent 就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告，另有 11 个可选扩展。"
+  "dd62b949c1b9a6aa": "Claude Code 通用 SEO 技能：29 个子技能与 20 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、Agent 就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告，另有 11 个可选扩展。",
+  "b4f7fd21b4375998": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。",
+  "de0bc19674316c09": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，提供机器可读契约和 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。"
 }

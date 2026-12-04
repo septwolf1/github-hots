@@ -220,5 +220,8 @@
   "405fff48397a7abb": "Firecrawl 是让 Agent 更智能的知识基础设施，将 Agent 连接至网络，并接入 Alexandria 资源库。",
   "dd62b949c1b9a6aa": "Claude Code 通用 SEO 技能：29 个子技能与 20 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、Agent 就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告，另有 11 个可选扩展。",
   "b4f7fd21b4375998": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。",
-  "de0bc19674316c09": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，提供机器可读契约和 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。"
+  "de0bc19674316c09": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，提供机器可读契约和 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。",
+  "2bc8c4b134da27f4": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。",
+  "d70be9d6740f916a": "ARTEX 全球版——LLM 多 Agent 自主渗透测试框架。默认英文，可切换韩语/中文/西班牙语/日语。仅限授权、防御和检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0）",
+  "7cf2d9d23a2f6c8d": "十一个免费 Claude 技能，可克隆任何应用：逆向分析、重建、测试漏洞，再修复用户不满之处。免费，MIT。"
 }

@@ -1,6 +1,6 @@
 {
   "since": "daily",
-  "generatedAt": "2026-12-02T21:33:30.605Z",
+  "generatedAt": "2026-12-04T00:54:36.217Z",
   "source": "https://github.com/trending?since=daily",
   "count": 16,
   "items": [
@@ -10,76 +10,76 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 33034,
-      "forks": 3303,
-      "gained": 1593,
+      "stars": 34462,
+      "forks": 3369,
+      "gained": 1422,
       "descriptionZh": "Claude Code 技能包，用于漏洞挖掘与外部红队工作——85 个技能、16 个斜杠命令、681 个披露报告模式，覆盖 24 个核心漏洞类别，另含企业身份与基础设施攻击矩阵。"
     },
     {
       "rank": 2,
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 331352,
-      "forks": 29653,
-      "gained": 975,
-      "descriptionZh": "一个行之有效的 Agent 技能框架与软件开发方法论。"
-    },
-    {
-      "rank": 3,
       "repo": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 215300,
-      "forks": 11480,
-      "gained": 842,
+      "stars": 216261,
+      "forks": 11538,
+      "gained": 966,
       "descriptionZh": "Firecrawl 是让 Agent 更智能的知识基础设施，将 Agent 连接至网络，并接入 Alexandria 资源库。"
     },
     {
+      "rank": 3,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 332257,
+      "forks": 29728,
+      "gained": 904,
+      "descriptionZh": "一个行之有效的 Agent 技能框架与软件开发方法论。"
+    },
+    {
       "rank": 4,
-      "repo": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars": 77820,
-      "forks": 5423,
-      "gained": 807,
-      "descriptionZh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。"
-    },
-    {
-      "rank": 5,
-      "repo": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 20929,
-      "forks": 2930,
-      "gained": 793,
-      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": 6,
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "stars": 23459,
-      "forks": 1650,
-      "gained": 771,
+      "stars": 24272,
+      "forks": 1715,
+      "gained": 833,
       "descriptionZh": "你唯一需要的下载器。下载器的集大成者。"
+    },
+    {
+      "rank": 5,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 78581,
+      "forks": 5463,
+      "gained": 759,
+      "descriptionZh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。"
+    },
+    {
+      "rank": 6,
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 21578,
+      "forks": 2988,
+      "gained": 694,
+      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     },
     {
       "rank": 7,
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 79503,
-      "forks": 7250,
-      "gained": 691,
-      "descriptionZh": "AI Agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网络研究任意主题，然后综合出有依据的摘要"
+      "stars": 80228,
+      "forks": 7391,
+      "gained": 689,
+      "descriptionZh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。"
     },
     {
       "rank": 8,
@@ -87,9 +87,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 69910,
-      "forks": 6558,
-      "gained": 578,
+      "stars": 70550,
+      "forks": 6615,
+      "gained": 585,
       "descriptionZh": "CLI-Anything：让所有软件成为 Agent 原生——CLI-Hub：https://clianything.cc/"
     },
     {
@@ -98,32 +98,32 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 74767,
-      "forks": 9910,
-      "gained": 557,
+      "stars": 75283,
+      "forks": 9973,
+      "gained": 513,
       "descriptionZh": "两小时从 0 训出你的 64M 大模型。"
     },
     {
       "rank": 10,
-      "repo": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "stars": 81701,
-      "forks": 6129,
-      "gained": 466,
-      "descriptionZh": "不止于 Notion 和 Miro。AFFiNE（读作 [ə‘fain]）是新一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制、开箱即用。"
-    },
-    {
-      "rank": 11,
       "repo": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15657,
-      "forks": 1855,
-      "gained": 399,
+      "stars": 16129,
+      "forks": 1846,
+      "gained": 490,
       "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
+    },
+    {
+      "rank": 11,
+      "repo": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 82148,
+      "forks": 6167,
+      "gained": 446,
+      "descriptionZh": "不止于 Notion 和 Miro。AFFiNE（读作 [ə‘fain]）是新一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制、开箱即用。"
     },
     {
       "rank": 12,
@@ -131,9 +131,9 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "stars": 10557,
-      "forks": 876,
-      "gained": 395,
+      "stars": 10963,
+      "forks": 890,
+      "gained": 402,
       "descriptionZh": "规避 App Store 和 Google Play 常见拒审。开放手册与提交前防护，含 128 个已记录拒审模式及修复、隐私清单与数据安全核查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法），以及面向 AI 编码 Agent 的技能。"
     },
     {
@@ -142,9 +142,9 @@
       "url": "https://github.com/Tracer-Cloud/opensre",
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
-      "stars": 17564,
-      "forks": 2392,
-      "gained": 303,
+      "stars": 18029,
+      "forks": 2423,
+      "gained": 365,
       "descriptionZh": "面向 CI/CD 可靠性的开源 Agent。"
     },
     {
@@ -153,9 +153,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21050,
-      "forks": 2505,
-      "gained": 232,
+      "stars": 21374,
+      "forks": 2531,
+      "gained": 290,
       "descriptionZh": "Cursor 插件规范与官方插件。"
     },
     {
@@ -164,9 +164,9 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
-      "stars": 13596,
-      "forks": 4040,
-      "gained": 157,
+      "stars": 13744,
+      "forks": 4051,
+      "gained": 126,
       "descriptionZh": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包"
     },
     {
@@ -175,9 +175,9 @@
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "stars": 34252,
-      "forks": 8691,
-      "gained": 130,
+      "stars": 34355,
+      "forks": 8695,
+      "gained": 119,
       "descriptionZh": "NGINX 开源官方仓库。"
     }
   ]

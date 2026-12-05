@@ -223,5 +223,16 @@
   "de0bc19674316c09": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，提供机器可读契约和 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。",
   "2bc8c4b134da27f4": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。",
   "d70be9d6740f916a": "ARTEX 全球版——LLM 多 Agent 自主渗透测试框架。默认英文，可切换韩语/中文/西班牙语/日语。仅限授权、防御和检测用途。（上游：Autumn-27/ARTEX，AGPL-3.0）",
-  "7cf2d9d23a2f6c8d": "十一个免费 Claude 技能，可克隆任何应用：逆向分析、重建、测试漏洞，再修复用户不满之处。免费，MIT。"
+  "7cf2d9d23a2f6c8d": "十一个免费 Claude 技能，可克隆任何应用：逆向分析、重建、测试漏洞，再修复用户不满之处。免费，MIT。",
+  "fad7369e959508f9": "生成式 UI 的开放标准",
+  "6620276e4d5381fd": "TradingAgents：迈向 Agent 化金融研究",
+  "a764612840f45162": "面向 Android 和 Linux 的轻量级类 LXC 容器运行时，原生运行完整 Linux 发行版，零性能损耗",
+  "5b3aac76dc07aa74": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。",
+  "bb58e4dce90845bf": "🎓 一条计算机科学自学的成长路径！",
+  "0fa414079d412798": "Bitcoin Core 集成/暂存树",
+  "42fa9e6b1b5aec4f": "面向红队的自主黑客 Agent",
+  "ccd9622403c8c2c7": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。",
+  "2ffa43fb16d297ab": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。",
+  "5a65c19673018ef2": "面向团队的多玩家 Agent 框架",
+  "e591aa2d58c500d6": "真正独立的 Web 浏览器"
 }

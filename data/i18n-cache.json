@@ -239,5 +239,8 @@
   "49b77b1e01d3d07e": "用于运行和训练 LLM 与扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
   "83b05de036a554ea": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售管道、群发和无代码自动化。可 Fork、定制品牌、自行托管。",
   "ad422ffe321c0718": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理",
-  "68364e0b3214ad9e": "关于如何使用 Figma MCP 服务器的指南"
+  "68364e0b3214ad9e": "关于如何使用 Figma MCP 服务器的指南",
+  "bfbde6918acf5b25": "Agent skill：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 Agent 架构），或将现有文件夹重构为 ICM 工作区",
+  "0be1c1f36e2db5d8": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+  "bc1e977a7a2b4d5a": "一款支持 Web 客户端访问的轻量级跨平台远程桌面软件"
 }

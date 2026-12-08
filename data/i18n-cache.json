@@ -242,5 +242,12 @@
   "68364e0b3214ad9e": "关于如何使用 Figma MCP 服务器的指南",
   "bfbde6918acf5b25": "Agent skill：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 Agent 架构），或将现有文件夹重构为 ICM 工作区",
   "0be1c1f36e2db5d8": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-  "bc1e977a7a2b4d5a": "一款支持 Web 客户端访问的轻量级跨平台远程桌面软件"
+  "bc1e977a7a2b4d5a": "一款支持 Web 客户端访问的轻量级跨平台远程桌面软件",
+  "fc7b6540f863fdab": "精选远程工作与资源列表，灵感来自 https://github.com/vinta/awesome-python",
+  "fc56e2a9e4a3afb8": "开源推理引擎，将模型分布到 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
+  "d77f7ef3633914b7": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 讲解。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
+  "a55ae6b037d41a6c": "从底层为速度而构建。Flectar Mail 提供原生性能、即时启动，空闲时仅占用约 20 MB 私有内存。",
+  "c657520a3c481377": "精选 Go 框架、库和软件列表",
+  "dc766f2d871ab0d9": "让任何网站成为你的 CLI，并为 AI Agent（Claude Code、Cursor、MCP）自动化已登录的 Chrome。内置 170+ 网站适配器及通用浏览器原语。",
+  "cbf1ccdfb3bcda40": "一个 AI 技能，为跨平台构建专业 UI/UX 提供设计智能。"
 }

@@ -1,8 +1,8 @@
 {
   "since": "weekly",
-  "generatedAt": "2026-12-07T07:48:42.130Z",
+  "generatedAt": "2026-12-08T10:46:26.391Z",
   "source": "https://github.com/trending?since=weekly",
-  "count": 15,
+  "count": 14,
   "items": [
     {
       "rank": 1,
@@ -10,9 +10,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 161433,
-      "forks": 10389,
-      "gained": 15240,
+      "stars": 165135,
+      "forks": 10600,
+      "gained": 15894,
       "descriptionZh": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 36041,
-      "forks": 3551,
-      "gained": 7983,
+      "stars": 36546,
+      "forks": 3455,
+      "gained": 6959,
       "descriptionZh": "Claude Code 技能包，用于漏洞挖掘与外部红队工作——85 个技能、16 个斜杠命令、681 个披露报告模式，覆盖 24 个核心漏洞类别，另含企业身份与基础设施攻击矩阵。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 136160,
-      "forks": 14937,
-      "gained": 5939,
+      "stars": 137146,
+      "forks": 15007,
+      "gained": 6680,
       "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
     },
     {
@@ -43,76 +43,76 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 334093,
-      "forks": 29944,
-      "gained": 5642,
+      "stars": 334718,
+      "forks": 29904,
+      "gained": 5405,
       "descriptionZh": "一个行之有效的 Agent 技能框架与软件开发方法论。"
     },
     {
       "rank": 5,
-      "repo": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars": 80064,
-      "forks": 5603,
-      "gained": 4658,
-      "descriptionZh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。"
-    },
-    {
-      "rank": 6,
-      "repo": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 81601,
-      "forks": 7586,
-      "gained": 4233,
-      "descriptionZh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。"
-    },
-    {
-      "rank": 7,
-      "repo": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22813,
-      "forks": 3127,
-      "gained": 4162,
-      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": 8,
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 19725,
-      "forks": 1488,
-      "gained": 3232,
+      "stars": 21122,
+      "forks": 1656,
+      "gained": 4419,
       "descriptionZh": "生成式 UI 的开放标准"
     },
     {
-      "rank": 9,
-      "repo": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 17047,
-      "forks": 1945,
-      "gained": 2853,
-      "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
+      "rank": 6,
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 80606,
+      "forks": 5558,
+      "gained": 4403,
+      "descriptionZh": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。不用 Mermaid 的粗糙方案。"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 82165,
+      "forks": 7496,
+      "gained": 3959,
+      "descriptionZh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。"
+    },
+    {
+      "rank": 8,
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 23200,
+      "forks": 3045,
+      "gained": 3834,
+      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+    },
+    {
+      "rank": 9,
       "repo": "kunkundi/crossdesk",
       "url": "https://github.com/kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": 12193,
-      "forks": 1352,
-      "gained": 2822,
+      "stars": 12620,
+      "forks": 1394,
+      "gained": 2738,
       "descriptionZh": "一款支持 Web 客户端访问的轻量级跨平台远程桌面软件"
+    },
+    {
+      "rank": 10,
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 17279,
+      "forks": 1815,
+      "gained": 2534,
+      "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
     },
     {
       "rank": 11,
@@ -120,9 +120,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46136,
-      "forks": 9019,
-      "gained": 2057,
+      "stars": 46341,
+      "forks": 9189,
+      "gained": 2245,
       "descriptionZh": "免训练的语言模型修改：移除审查、抑制废话、减少谄媚等"
     },
     {
@@ -131,42 +131,31 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 22185,
-      "forks": 2772,
-      "gained": 1798,
+      "stars": 22447,
+      "forks": 2697,
+      "gained": 1750,
       "descriptionZh": "Cursor 插件规范与官方插件。"
     },
     {
       "rank": 13,
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4331,
+      "forks": 843,
+      "gained": 1296,
+      "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+    },
+    {
+      "rank": 14,
       "repo": "anthropics/formal-math",
       "url": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2164,
-      "forks": 279,
-      "gained": 949
-    },
-    {
-      "rank": 14,
-      "repo": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 91872,
-      "forks": 39765,
-      "gained": 724,
-      "descriptionZh": "Bitcoin Core 集成/暂存树"
-    },
-    {
-      "rank": 15,
-      "repo": "yc-software/qm",
-      "url": "https://github.com/yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "language": "TypeScript",
-      "stars": 16456,
-      "forks": 2036,
-      "gained": 405,
-      "descriptionZh": "面向团队的多玩家 Agent 框架"
+      "stars": 2270,
+      "forks": 285,
+      "gained": 1039
     }
   ]
 }

@@ -249,5 +249,13 @@
   "a55ae6b037d41a6c": "从底层为速度而构建。Flectar Mail 提供原生性能、即时启动，空闲时仅占用约 20 MB 私有内存。",
   "c657520a3c481377": "精选 Go 框架、库和软件列表",
   "dc766f2d871ab0d9": "让任何网站成为你的 CLI，并为 AI Agent（Claude Code、Cursor、MCP）自动化已登录的 Chrome。内置 170+ 网站适配器及通用浏览器原语。",
-  "cbf1ccdfb3bcda40": "一个 AI 技能，为跨平台构建专业 UI/UX 提供设计智能。"
+  "cbf1ccdfb3bcda40": "一个 AI 技能，为跨平台构建专业 UI/UX 提供设计智能。",
+  "18f2113f00c10671": "一体化桌面本地 AI 工作室：聊天、图像与视频生成、编码 Agent 集于一个免费开源应用。支持 Windows 和 Linux，无需 Docker、终端或云服务。",
+  "f5492ee3b575d4e1": "生产级智能体 IM 机器人开发平台：Agent 与知识库编排、插件系统，支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等。",
+  "003d7d6a2424e012": "Sellbird（原 Harvey）：开源外联平台，运行在你的 Claude 或 ChatGPT 套餐上。可寻找公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。",
+  "c1f936cfd6f25f47": "AI 副业赚钱大集合，教你如何利用 AI 做副业项目，赚取额外收益。The Ultimate Guide to Making Money with AI Side Hustles，英文版有更多内容。",
+  "c2ba982fe6c85928": "免费开源的分布式 RESTful 搜索引擎",
+  "e043e0d148194c91": "完整的容器管理平台",
+  "751bffc9aa2bf467": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。",
+  "9d8ad934898d3f69": "面向 AI Agent 的跨框架、自我改进记忆层。加入社区：https://discord.com/invite/zdNChS2fBu"
 }

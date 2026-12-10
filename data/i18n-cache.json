@@ -257,5 +257,15 @@
   "c2ba982fe6c85928": "免费开源的分布式 RESTful 搜索引擎",
   "e043e0d148194c91": "完整的容器管理平台",
   "751bffc9aa2bf467": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。",
-  "9d8ad934898d3f69": "面向 AI Agent 的跨框架、自我改进记忆层。加入社区：https://discord.com/invite/zdNChS2fBu"
+  "9d8ad934898d3f69": "面向 AI Agent 的跨框架、自我改进记忆层。加入社区：https://discord.com/invite/zdNChS2fBu",
+  "06c4f95f6cdf3925": "面向 Rust 的 GPU 加速开源 UI 框架，融合即时模式与保留模式。🚀",
+  "851f219d9fa056cd": "生产级多平台智能机器人开发平台，支持 Workflow、Agent、知识库编排与插件系统，覆盖 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、Matrix 等平台，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama 等",
+  "ad2e9ffbd873d0be": "与你共同成长的 Agent",
+  "7af81a8262044bf4": "MiniMax Code：在成本与注意力约束下交付智能",
+  "614f36d47efa1e0a": "开源实时全球情报仪表盘、REST API 与 MCP server，涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险。",
+  "b3b05ee1f04344e3": "Salesforce 精选的 Agent 技能集合，用于构建应用。针对 Agentforce Vibes 优化，兼容所有 AI 工具。",
+  "8bcc5531b083bd2d": "Laravel Rust 是面向大型应用的全栈 Web 框架。",
+  "9cb61aa41989fa5a": "Laravel 是用于构建大型应用的 Web 应用框架，这是该框架的 Rust 实现。",
+  "4a7001ab27d423bb": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、发现均有证据支撑。为 Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
+  "120701956c88c004": "用代码制作电影风格的 Claude Code 工具箱：99 种现成风格，也可自定义。每种风格由风格提示词和完全用代码制作的演示影片组成，无需视频模型。由 Lemomo 打造。"
 }

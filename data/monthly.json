@@ -1,8 +1,8 @@
 {
   "since": "monthly",
-  "generatedAt": "2026-12-10T14:15:37.362Z",
+  "generatedAt": "2026-12-11T14:52:12.030Z",
   "source": "https://github.com/trending?since=monthly",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "rank": 1,
@@ -10,9 +10,9 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 95431,
-      "forks": 16272,
-      "gained": 41588,
+      "stars": 96636,
+      "forks": 16448,
+      "gained": 41066,
       "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 36162,
-      "forks": 13111,
-      "gained": 33995,
+      "stars": 37634,
+      "forks": 13608,
+      "gained": 34521,
       "descriptionZh": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、发现均有证据支撑。为 Autumn-27/ARTEX 的社区延续，AGPL-3.0。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37248,
-      "forks": 3482,
-      "gained": 31784,
+      "stars": 37513,
+      "forks": 3514,
+      "gained": 32111,
       "descriptionZh": "Claude Code 技能包，用于漏洞挖掘与外部红队工作——85 个技能、16 个斜杠命令、681 个披露报告模式，覆盖 24 个核心漏洞类别，另含企业身份与基础设施攻击矩阵。"
     },
     {
@@ -43,32 +43,32 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 335829,
-      "forks": 29986,
-      "gained": 24598,
+      "stars": 336281,
+      "forks": 30036,
+      "gained": 24535,
       "descriptionZh": "一个行之有效的 Agent 技能框架与软件开发方法论。"
     },
     {
       "rank": 5,
-      "repo": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 206607,
-      "forks": 24186,
-      "gained": 16651,
-      "descriptionZh": "Agent Skills 的公开仓库"
-    },
-    {
-      "rank": 6,
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83083,
-      "forks": 7543,
-      "gained": 15941,
+      "stars": 83449,
+      "forks": 7578,
+      "gained": 16266,
       "descriptionZh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。"
+    },
+    {
+      "rank": 6,
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 207013,
+      "forks": 24252,
+      "gained": 15417,
+      "descriptionZh": "Agent Skills 的公开仓库"
     },
     {
       "rank": 7,
@@ -76,9 +76,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72414,
-      "forks": 6678,
-      "gained": 13954,
+      "stars": 72681,
+      "forks": 6701,
+      "gained": 14158,
       "descriptionZh": "CLI-Anything：让所有软件成为 Agent 原生——CLI-Hub：https://clianything.cc/"
     },
     {
@@ -87,9 +87,9 @@
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 27725,
-      "forks": 3695,
-      "gained": 13551,
+      "stars": 28278,
+      "forks": 3760,
+      "gained": 13554,
       "descriptionZh": "用代码制作电影风格的 Claude Code 工具箱：99 种现成风格，也可自定义。每种风格由风格提示词和完全用代码制作的演示影片组成，无需视频模型。由 Lemomo 打造。"
     },
     {
@@ -98,9 +98,9 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76404,
-      "forks": 9984,
-      "gained": 11466,
+      "stars": 76559,
+      "forks": 10000,
+      "gained": 11593,
       "descriptionZh": "两小时从 0 训出你的 64M 大模型。"
     },
     {
@@ -109,9 +109,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15667,
-      "forks": 1194,
-      "gained": 10563,
+      "stars": 15916,
+      "forks": 1216,
+      "gained": 10809,
       "descriptionZh": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，提供机器可读契约和 MCP server，支持 Claude Code、Cursor 和 Codex。剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API key。"
     },
     {
@@ -120,9 +120,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17681,
-      "forks": 1821,
-      "gained": 8912,
+      "stars": 17815,
+      "forks": 1829,
+      "gained": 9074,
       "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
     },
     {
@@ -131,54 +131,54 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 17120,
-      "forks": 1395,
-      "gained": 7184,
+      "stars": 17193,
+      "forks": 1402,
+      "gained": 7241,
       "descriptionZh": "用于跟进并掌控 Agent 的工作空间——塑造、决策、规划、标注、审查代码、与团队共享，一键将所有反馈发送给 Agent。"
     },
     {
       "rank": 13,
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 23268,
+      "forks": 2743,
+      "gained": 7199,
+      "descriptionZh": "Cursor 插件规范与官方插件。"
+    },
+    {
+      "rank": 14,
       "repo": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10493,
-      "forks": 1553,
-      "gained": 6700,
+      "stars": 10602,
+      "forks": 1566,
+      "gained": 6808,
       "descriptionZh": "面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "repo": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46634,
-      "forks": 9415,
-      "gained": 6628,
+      "stars": 46750,
+      "forks": 9528,
+      "gained": 6655,
       "descriptionZh": "免训练的语言模型修改：移除审查、抑制废话、减少谄媚等"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "repo": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57819,
-      "forks": 4041,
-      "gained": 6518,
+      "stars": 58075,
+      "forks": 4055,
+      "gained": 6508,
       "descriptionZh": "教你的 Agent 使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式。"
-    },
-    {
-      "rank": 16,
-      "repo": "ggml-org/llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "stars": 138565,
-      "forks": 26958,
-      "gained": 5979,
-      "descriptionZh": "用 C/C++ 实现 LLM 推理"
     },
     {
       "rank": 17,
@@ -186,10 +186,21 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71258,
-      "forks": 3452,
-      "gained": 4509,
+      "stars": 71360,
+      "forks": 3455,
+      "gained": 4548,
       "descriptionZh": "真正独立的 Web 浏览器"
+    },
+    {
+      "rank": 18,
+      "repo": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 6799,
+      "forks": 613,
+      "gained": 4221,
+      "descriptionZh": "面向 Cursor、Claude Code、Kiro 和 Codex 的 94 个专业 Blender 技能，由 MCP 驱动的从 blockout 到引擎导出的生产管线。"
     }
   ]
 }

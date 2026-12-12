@@ -1,8 +1,8 @@
 {
   "since": "weekly",
-  "generatedAt": "2026-12-11T14:52:10.726Z",
+  "generatedAt": "2026-12-12T14:39:07.384Z",
   "source": "https://github.com/trending?since=weekly",
-  "count": 18,
+  "count": 17,
   "items": [
     {
       "rank": 1,
@@ -10,9 +10,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 175101,
-      "forks": 11271,
-      "gained": 18651,
+      "stars": 177112,
+      "forks": 11409,
+      "gained": 19578,
       "descriptionZh": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。"
     },
     {
@@ -21,32 +21,32 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 60384,
-      "forks": 6968,
-      "gained": 9398,
+      "stars": 61175,
+      "forks": 6994,
+      "gained": 9831,
       "descriptionZh": "在任何消费级硬件上运行大 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
     },
     {
       "rank": 3,
-      "repo": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 139019,
-      "forks": 15144,
-      "gained": 6790,
-      "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
-    },
-    {
-      "rank": 4,
       "repo": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 17276,
-      "forks": 1477,
-      "gained": 6347,
+      "stars": 18086,
+      "forks": 1535,
+      "gained": 7587,
       "descriptionZh": "开源推理引擎，将模型分布到 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。"
+    },
+    {
+      "rank": 4,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 139463,
+      "forks": 15173,
+      "gained": 6685,
+      "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22668,
-      "forks": 1761,
-      "gained": 5893,
+      "stars": 22986,
+      "forks": 1703,
+      "gained": 5928,
       "descriptionZh": "生成式 UI 的开放标准"
     },
     {
@@ -65,20 +65,21 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 10908,
-      "forks": 2001,
-      "gained": 3337,
+      "stars": 11188,
+      "forks": 2003,
+      "gained": 3748,
       "descriptionZh": "面向红队的自主黑客 Agent"
     },
     {
       "rank": 7,
-      "repo": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 23118,
-      "forks": 3413,
-      "gained": 2909
+      "stars": 23620,
+      "forks": 2313,
+      "gained": 3346,
+      "descriptionZh": "在聊天中工作的 AI Agent：工作流、Agent、知识库编排与插件系统，支持 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix，集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等"
     },
     {
       "rank": 8,
@@ -86,65 +87,64 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5956,
-      "forks": 1085,
-      "gained": 2859,
+      "stars": 6322,
+      "forks": 1108,
+      "gained": 3232,
       "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
       "rank": 9,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 8092,
+      "forks": 1134,
+      "gained": 3083,
+      "descriptionZh": "一体化桌面本地 AI 工作室：聊天、图像与视频生成、编码 Agent 集于一个免费开源应用。支持 Windows 和 Linux，无需 Docker、终端或云服务。"
+    },
+    {
+      "rank": 10,
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 23292,
+      "forks": 3411,
+      "gained": 2919
+    },
+    {
+      "rank": 11,
       "repo": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33728,
-      "forks": 2934,
-      "gained": 2610,
+      "stars": 33839,
+      "forks": 2876,
+      "gained": 2684,
       "descriptionZh": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "repo": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83267,
-      "forks": 8016,
-      "gained": 2496,
+      "stars": 83576,
+      "forks": 7983,
+      "gained": 2539,
       "descriptionZh": "用于运行和训练 LLM 与扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
     {
-      "rank": 11,
-      "repo": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "stars": 10497,
-      "forks": 2099,
-      "gained": 2255,
-      "descriptionZh": "Sellbird（原 Harvey）：开源外联平台，运行在你的 Claude 或 ChatGPT 套餐上。可寻找公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。"
-    },
-    {
-      "rank": 12,
-      "repo": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 22708,
-      "forks": 2175,
-      "gained": 1916,
-      "descriptionZh": "在聊天中工作的 AI Agent：工作流、Agent、知识库编排与插件系统，支持 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ、Matrix，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw、hermes agent、Multica"
-    },
-    {
       "rank": 13,
-      "repo": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "stars": 6703,
-      "forks": 222,
-      "gained": 1789,
-      "descriptionZh": "真正快速的程序化视频渲染框架"
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37501,
+      "forks": 2518,
+      "gained": 1630,
+      "descriptionZh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。"
     },
     {
       "rank": 14,
@@ -152,32 +152,32 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 92351,
-      "forks": 39883,
-      "gained": 1566,
+      "stars": 92380,
+      "forks": 39814,
+      "gained": 1547,
       "descriptionZh": "Bitcoin Core 集成/暂存树"
     },
     {
       "rank": 15,
-      "repo": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": 33127,
-      "forks": 3326,
-      "gained": 1540,
-      "descriptionZh": "让任何网站成为你的 CLI，并为 AI Agent（Claude Code、Cursor、MCP）自动化已登录的 Chrome。内置 170+ 网站适配器及通用浏览器原语。"
-    },
-    {
-      "rank": 16,
       "repo": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4367,
-      "forks": 7883,
-      "gained": 1372,
+      "stars": 4463,
+      "forks": 7889,
+      "gained": 1497,
       "descriptionZh": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售管道、群发和无代码自动化。可 Fork、定制品牌、自行托管。"
+    },
+    {
+      "rank": 16,
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93276,
+      "forks": 14655,
+      "gained": 1372,
+      "descriptionZh": "开源实时全球情报仪表盘、REST API 与 MCP server，涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险。"
     },
     {
       "rank": 17,
@@ -185,21 +185,10 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25446,
-      "forks": 2634,
-      "gained": 1179,
+      "stars": 25547,
+      "forks": 2590,
+      "gained": 1236,
       "descriptionZh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理"
-    },
-    {
-      "rank": 18,
-      "repo": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "language": "Python",
-      "stars": 2593,
-      "forks": 301,
-      "gained": 304,
-      "descriptionZh": "关于如何使用 Figma MCP 服务器的指南"
     }
   ]
 }

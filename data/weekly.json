@@ -1,8 +1,8 @@
 {
   "since": "weekly",
-  "generatedAt": "2026-12-13T13:09:03.719Z",
+  "generatedAt": "2026-12-14T13:50:00.328Z",
   "source": "https://github.com/trending?since=weekly",
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "rank": 1,
@@ -10,9 +10,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 178833,
-      "forks": 11538,
-      "gained": 19818,
+      "stars": 182036,
+      "forks": 11731,
+      "gained": 19830,
       "descriptionZh": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 62113,
-      "forks": 7002,
-      "gained": 9798,
+      "stars": 63166,
+      "forks": 7086,
+      "gained": 9653,
       "descriptionZh": "在任何消费级硬件上运行大 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 18712,
-      "forks": 1563,
-      "gained": 8325,
+      "stars": 19378,
+      "forks": 1634,
+      "gained": 8800,
       "descriptionZh": "开源推理引擎，将模型分布到 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。"
     },
     {
@@ -43,76 +43,76 @@
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 72307,
-      "forks": 9061,
-      "gained": 7402,
+      "stars": 72950,
+      "forks": 9161,
+      "gained": 7709,
       "descriptionZh": "Hindsight：会学习的 Agent 记忆。"
     },
     {
       "rank": 5,
-      "repo": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 11832,
-      "forks": 1014,
-      "gained": 6557,
-      "descriptionZh": "Agent skill：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 Agent 架构），或将现有文件夹重构为 ICM 工作区"
-    },
-    {
-      "rank": 6,
-      "repo": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 139927,
-      "forks": 15190,
-      "gained": 5515,
-      "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
-    },
-    {
-      "rank": 7,
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 23293,
-      "forks": 1641,
-      "gained": 5302,
-      "descriptionZh": "生成式 UI 的开放标准"
-    },
-    {
-      "rank": 8,
       "repo": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 109318,
-      "forks": 7543,
-      "gained": 5224,
+      "stars": 110044,
+      "forks": 7603,
+      "gained": 5253,
       "descriptionZh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 讲解。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
     },
     {
-      "rank": 9,
-      "repo": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "rank": 6,
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": 24299,
-      "forks": 2535,
-      "gained": 4248,
-      "descriptionZh": "在聊天中工作的 AI Agent：工作流、Agent、知识库编排与插件系统，支持 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix，集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等"
+      "stars": 12193,
+      "forks": 1045,
+      "gained": 5251,
+      "descriptionZh": "Agent skill：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 Agent 架构），或将现有文件夹重构为 ICM 工作区"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24663,
+      "forks": 2563,
+      "gained": 4981,
+      "descriptionZh": "在聊天中工作的 AI Agent：支持 Workflow、Agent、Knowledge、Plugins，接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等"
+    },
+    {
+      "rank": 8,
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 23591,
+      "forks": 1645,
+      "gained": 4643,
+      "descriptionZh": "生成式 UI 的开放标准"
+    },
+    {
+      "rank": 9,
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 11421,
-      "forks": 1976,
-      "gained": 3784,
+      "stars": 13099,
+      "forks": 2335,
+      "gained": 3924,
       "descriptionZh": "面向红队的自主黑客 Agent"
+    },
+    {
+      "rank": 10,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 39948,
+      "forks": 2828,
+      "gained": 3596,
+      "descriptionZh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。"
     },
     {
       "rank": 11,
@@ -120,9 +120,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6623,
-      "forks": 1123,
-      "gained": 3362,
+      "stars": 6989,
+      "forks": 1170,
+      "gained": 3397,
       "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 8353,
-      "forks": 1145,
-      "gained": 3177,
+      "stars": 8910,
+      "forks": 1208,
+      "gained": 3362,
       "descriptionZh": "一体化桌面本地 AI 工作室：聊天、图像与视频生成、编码 Agent 集于一个免费开源应用。支持 Windows 和 Linux，无需 Docker、终端或云服务。"
     },
     {
@@ -142,9 +142,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83770,
-      "forks": 7922,
-      "gained": 2659,
+      "stars": 83968,
+      "forks": 7939,
+      "gained": 2418,
       "descriptionZh": "用于运行和训练 LLM 与扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
     },
     {
@@ -153,64 +153,53 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 23410,
-      "forks": 3386,
-      "gained": 2656
+      "stars": 23533,
+      "forks": 3391,
+      "gained": 2385
     },
     {
       "rank": 15,
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 38461,
-      "forks": 2751,
-      "gained": 2655,
-      "descriptionZh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。"
-    },
-    {
-      "rank": 16,
-      "repo": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 33970,
-      "forks": 2817,
-      "gained": 2254,
-      "descriptionZh": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。"
-    },
-    {
-      "rank": 17,
       "repo": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 93834,
-      "forks": 14842,
-      "gained": 1817,
+      "stars": 94650,
+      "forks": 15015,
+      "gained": 2340,
       "descriptionZh": "开源实时全球情报仪表盘、REST API 与 MCP server，涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险。"
     },
     {
-      "rank": 18,
-      "repo": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": 33275,
-      "forks": 3267,
-      "gained": 1509,
-      "descriptionZh": "让任何网站成为你的 CLI，并为 AI Agent（Claude Code、Cursor、MCP）自动化已登录的 Chrome。内置 170+ 网站适配器及通用浏览器原语。"
+      "rank": 16,
+      "repo": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 11109,
+      "forks": 2214,
+      "gained": 2271,
+      "descriptionZh": "Sellbird（原 Harvey）：开源外联平台，运行在你的 Claude 或 ChatGPT 套餐上。可寻找公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。"
     },
     {
-      "rank": 19,
-      "repo": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "rank": 17,
+      "repo": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 18143,
+      "forks": 1262,
+      "gained": 1582,
+      "descriptionZh": "跨平台 Xcode 替代方案。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。"
+    },
+    {
+      "rank": 18,
+      "repo": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 25623,
-      "forks": 2512,
-      "gained": 1245,
-      "descriptionZh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理"
+      "stars": 1618,
+      "forks": 568,
+      "gained": 404,
+      "descriptionZh": "Salesforce 精选的 Agent 技能集合，用于构建应用。针对 Agentforce Vibes 优化，兼容所有 AI 工具。"
     }
   ]
 }

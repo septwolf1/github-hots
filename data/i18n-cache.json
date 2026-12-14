@@ -281,5 +281,11 @@
   "20ce0ff3b37fe07c": "数百个模型与提供商。一条命令即可找出适配你硬件的方案。",
   "06a995720ad1d9b0": "开源、自托管的客户支持平台，单二进制部署。Intercom、Zendesk、Chatwoot 的轻量替代方案。",
   "ea6d48dc107ece43": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具。它分析源码、识别攻击向量，并执行真实漏洞利用，在上线前验证漏洞。",
-  "ef5f83c533b7b42d": "一款 OSINT 工具，可按用户名和邮箱在社交网络中搜索账号。"
+  "ef5f83c533b7b42d": "一款 OSINT 工具，可按用户名和邮箱在社交网络中搜索账号。",
+  "0bbf96443abd7715": "显示并控制你的 Android 设备",
+  "0c8e8f6b2319fa94": "用 Rust 重写的 Minecraft 26.3。",
+  "96002bb43277feb5": "Codex 技能目录",
+  "a39538af23f9bb17": "使用 OpenAI API 的示例与指南",
+  "e2105077358a2e67": "qBittorrent BitTorrent 客户端",
+  "0cb441965ec0a149": "在聊天中工作的 AI Agent：支持 Workflow、Agent、Knowledge、Plugins，接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等"
 }

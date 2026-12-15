@@ -287,5 +287,9 @@
   "96002bb43277feb5": "Codex 技能目录",
   "a39538af23f9bb17": "使用 OpenAI API 的示例与指南",
   "e2105077358a2e67": "qBittorrent BitTorrent 客户端",
-  "0cb441965ec0a149": "在聊天中工作的 AI Agent：支持 Workflow、Agent、Knowledge、Plugins，接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等"
+  "0cb441965ec0a149": "在聊天中工作的 AI Agent：支持 Workflow、Agent、Knowledge、Plugins，接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等",
+  "9d890b5400e3d538": "一款快速的原生 Microsoft Teams 聊天客户端。",
+  "2ad5c784b752c39c": "OpenAI 插件",
+  "7e2a0c997baeb9e3": "本地 UI，可快速运行和训练 LLM 与扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+  "79813279a733534c": "面向 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的专业 Blender 5.3 工作流 Agent Skills：建模、UV、PBR、烘焙、绑定、动画、导出与 QA。"
 }

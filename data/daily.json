@@ -1,6 +1,6 @@
 {
   "since": "daily",
-  "generatedAt": "2026-12-16T11:39:53.443Z",
+  "generatedAt": "2026-12-17T05:38:04.189Z",
   "source": "https://github.com/trending?since=daily",
   "count": 12,
   "items": [
@@ -10,9 +10,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17156,
-      "forks": 3042,
-      "gained": 2615,
+      "stars": 18221,
+      "forks": 3130,
+      "gained": 2614,
       "descriptionZh": "面向红队的自主黑客 Agent"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 107773,
-      "forks": 10152,
-      "gained": 2126,
+      "stars": 108928,
+      "forks": 10153,
+      "gained": 2118,
       "descriptionZh": "开源 AI 视频编辑器：可剪辑自有素材，或用 Claude Code、Codex 或免费 Studio 应用创作和重制任意视频。写 HTML，渲染 MP4。由 HeyGen 出品。"
     },
     {
@@ -32,8 +32,8 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 348960,
-      "forks": 29640,
+      "stars": 349905,
+      "forks": 29677,
       "gained": 1313,
       "descriptionZh": "面向真正工程师的 Skills，直接来自我的 .agents 目录。"
     },
@@ -43,8 +43,8 @@
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 14459,
-      "forks": 2583,
+      "stars": 14935,
+      "forks": 2516,
       "gained": 1040,
       "descriptionZh": "用 Rust 重写的 Minecraft 26.3。"
     },
@@ -54,53 +54,53 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 2225,
-      "forks": 259,
-      "gained": 830,
+      "stars": 2712,
+      "forks": 293,
+      "gained": 825,
       "descriptionZh": "一款快速的原生 Microsoft Teams 聊天客户端。"
     },
     {
       "rank": 6,
-      "repo": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 9479,
-      "forks": 1219,
-      "gained": 621,
-      "descriptionZh": "OpenAI 插件"
-    },
-    {
-      "rank": 7,
-      "repo": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "stars": 1658,
-      "forks": 119,
-      "gained": 521,
-      "descriptionZh": "基于 Avalonia 构建的开源 C# 和 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 驱动的编辑器、自带热重载的调试器、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码 Agent 的 MCP 服务器。"
-    },
-    {
-      "rank": 8,
-      "repo": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "stars": 10683,
-      "forks": 2332,
-      "gained": 170
-    },
-    {
-      "rank": 9,
       "repo": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 70659,
-      "forks": 6988,
-      "gained": 160,
+      "stars": 71576,
+      "forks": 7043,
+      "gained": 753,
       "descriptionZh": "从氛围编程到 Agent 工程——熟能生巧，让 Claude 臻于完美"
+    },
+    {
+      "rank": 7,
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10374,
+      "forks": 1273,
+      "gained": 620,
+      "descriptionZh": "OpenAI 插件"
+    },
+    {
+      "rank": 8,
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1956,
+      "forks": 142,
+      "gained": 523,
+      "descriptionZh": "基于 Avalonia 构建的开源 C# 和 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 驱动的编辑器、自带热重载的调试器、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码 Agent 的 MCP 服务器。"
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "stars": 11005,
+      "forks": 2362,
+      "gained": 173
     },
     {
       "rank": 10,
@@ -108,8 +108,8 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars": 40297,
-      "forks": 1049,
+      "stars": 40568,
+      "forks": 1070,
       "gained": 48,
       "descriptionZh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM"
     },
@@ -119,9 +119,9 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "stars": 40458,
-      "forks": 2288,
-      "gained": 27,
+      "stars": 40761,
+      "forks": 2239,
+      "gained": 33,
       "descriptionZh": "⚡️ 用 Go 编写的、受 Express 启发的 Web 框架"
     },
     {
@@ -130,8 +130,8 @@
       "url": "https://github.com/vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 3291,
-      "forks": 3045,
+      "stars": 3407,
+      "forks": 3053,
       "gained": 6,
       "descriptionZh": "社区维护的华为昇腾 vLLM 硬件插件"
     }

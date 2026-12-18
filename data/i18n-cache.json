@@ -299,5 +299,8 @@
   "d5f5230f566dcd93": "社区维护的华为昇腾 vLLM 硬件插件",
   "d537005ae5283831": "在你的聊天中工作的 AI Agent——工作流、Agent、知识库、插件；支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等",
   "2cbe012844843282": "面向漏洞挖掘和外部红队工作的 Claude Code 技能包——87 个技能、17 个斜杠命令、681 个披露报告模式，覆盖 24 类核心漏洞，另含企业身份与基础设施攻击矩阵。",
-  "410d49d0061fefb9": "面向设计师和构建者的 Agent 技能，适用于 Codex、Claude、Cursor 等 AI 编码 Agent"
+  "410d49d0061fefb9": "面向设计师和构建者的 Agent 技能，适用于 Codex、Claude、Cursor 等 AI 编码 Agent",
+  "a0ef7fde318900f1": "面向 Windows、macOS 和 Linux 的免费开源 C# 与 .NET IDE：后退调试、热重载、CPU 与内存分析器、数据库工具、XAML 实时预览、Godot 游戏、Aspire 与容器，以及可供 AI 编码 Agent 使用的工具。",
+  "fec43978ab8ccc41": "用于 Gemini API、SDK 及模型/Agent 交互的 Skills",
+  "d0b98b5fadfc9bee": "openpilot 是一个机器人操作系统，目前已为 300 多款受支持车型升级驾驶辅助系统。"
 }

@@ -302,5 +302,10 @@
   "410d49d0061fefb9": "面向设计师和构建者的 Agent 技能，适用于 Codex、Claude、Cursor 等 AI 编码 Agent",
   "a0ef7fde318900f1": "面向 Windows、macOS 和 Linux 的免费开源 C# 与 .NET IDE：后退调试、热重载、CPU 与内存分析器、数据库工具、XAML 实时预览、Godot 游戏、Aspire 与容器，以及可供 AI 编码 Agent 使用的工具。",
   "fec43978ab8ccc41": "用于 Gemini API、SDK 及模型/Agent 交互的 Skills",
-  "d0b98b5fadfc9bee": "openpilot 是一个机器人操作系统，目前已为 300 多款受支持车型升级驾驶辅助系统。"
+  "d0b98b5fadfc9bee": "openpilot 是一个机器人操作系统，目前已为 300 多款受支持车型升级驾驶辅助系统。",
+  "f39b61fb1273abea": "由你的编码 Agent 执导，用代码生成电影级发布影片与动态设计。",
+  "600ed9567d5f37fa": "面向数据与 AI 的开放多模态目录",
+  "0db398a5eb1381d2": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署先进的 Physics-AI 模型",
+  "ee322d314a11f442": "开源、本地优先的私密会议 AI 记事本。无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代品。",
+  "52190c0471228096": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。"
 }

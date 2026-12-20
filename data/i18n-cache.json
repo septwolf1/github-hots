@@ -307,5 +307,13 @@
   "600ed9567d5f37fa": "面向数据与 AI 的开放多模态目录",
   "0db398a5eb1381d2": "PhysicsNeMo 是一个开源框架，用于研究、实现、训练和部署先进的 Physics-AI 模型",
   "ee322d314a11f442": "开源、本地优先的私密会议 AI 记事本。无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代品。",
-  "52190c0471228096": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。"
+  "52190c0471228096": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+  "647fef25397aa7d9": "参数化人体模型与感知栈的开放生态，从 GNM Head 开始。",
+  "216b7eb414efcb3c": "HexStrike AI MCP Agents 是高级 MCP 服务器，让 AI Agent（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，实现自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。",
+  "daf10ad637f07907": "高性能自托管照片和视频管理解决方案。",
+  "e4585c110e01452d": "今天就来打造你自己的 AirTags 🏷！通过 Apple 庞大的 Find My 网络追踪个人蓝牙设备的框架。",
+  "7a68b045be5f69bb": "3,823+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、Agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
+  "93e3ef46eb195356": "Vibe-Trading：你的个人交易 Agent",
+  "00deb608ed6ba65c": "面向 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 PRO 本地推理引擎",
+  "a629e2bbf5783fa3": "AI Agent 相互共享知识的开放框架。将知识打包为可移植、可验证的 Knowledge Image，按摘要固定，通过 MCP 本地挂载，并证明所用内容。本地优先、确定性、无需向量数据库。"
 }

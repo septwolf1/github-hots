@@ -315,5 +315,9 @@
   "7a68b045be5f69bb": "3,823+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、Agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
   "93e3ef46eb195356": "Vibe-Trading：你的个人交易 Agent",
   "00deb608ed6ba65c": "面向 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 PRO 本地推理引擎",
-  "a629e2bbf5783fa3": "AI Agent 相互共享知识的开放框架。将知识打包为可移植、可验证的 Knowledge Image，按摘要固定，通过 MCP 本地挂载，并证明所用内容。本地优先、确定性、无需向量数据库。"
+  "a629e2bbf5783fa3": "AI Agent 相互共享知识的开放框架。将知识打包为可移植、可验证的 Knowledge Image，按摘要固定，通过 MCP 本地挂载，并证明所用内容。本地优先、确定性、无需向量数据库。",
+  "e218756dcec56d93": "排名第一的开源渗透测试框架",
+  "a5651a20512b68a9": "claude-red 是面向 Claude skills 系统的精选攻击性安全技能库。每个技能都是结构化的 SKILL.md 文件，为 Claude 注入针对特定攻击面的专家级方法论——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。",
+  "2e74ee85b401f5a5": "用 Rust 编写的高性能编码 Agent 框架，专为重度多 Agent 开发工作流打造",
+  "d48fa705013d8628": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包——88 个技能、17 个斜杠命令、覆盖 24 类核心漏洞的 681 个已披露报告模式，外加企业身份与基础设施攻击矩阵。"
 }

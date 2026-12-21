@@ -1,8 +1,8 @@
 {
   "since": "weekly",
-  "generatedAt": "2026-12-20T04:44:05.505Z",
+  "generatedAt": "2026-12-21T05:15:04.055Z",
   "source": "https://github.com/trending?since=weekly",
-  "count": 16,
+  "count": 15,
   "items": [
     {
       "rank": 1,
@@ -10,9 +10,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 197089,
-      "forks": 12764,
-      "gained": 19157,
+      "stars": 199759,
+      "forks": 12940,
+      "gained": 19558,
       "descriptionZh": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。"
     },
     {
@@ -21,9 +21,9 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 27860,
-      "forks": 932,
-      "gained": 11610,
+      "stars": 29670,
+      "forks": 992,
+      "gained": 11319,
       "descriptionZh": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。"
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 20504,
-      "forks": 2074,
-      "gained": 11441,
+      "stars": 21837,
+      "forks": 2177,
+      "gained": 10070,
       "descriptionZh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护"
     },
     {
@@ -43,21 +43,21 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 20649,
-      "forks": 3455,
-      "gained": 9188,
+      "stars": 21230,
+      "forks": 3574,
+      "gained": 9491,
       "descriptionZh": "面向红队的自主黑客 Agent"
     },
     {
       "rank": 5,
-      "repo": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars": 216742,
-      "forks": 12759,
-      "gained": 6668,
-      "descriptionZh": "让你的 AI agent 像房间里最懒的资深开发者那样思考。最好的代码是你从未写过的代码。"
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 353994,
+      "forks": 30004,
+      "gained": 7773,
+      "descriptionZh": "面向真正工程师的 Skills，直接来自我的 .agents 目录。"
     },
     {
       "rank": 6,
@@ -65,9 +65,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42952,
-      "forks": 2831,
-      "gained": 5515,
+      "stars": 43346,
+      "forks": 2855,
+      "gained": 4725,
       "descriptionZh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。"
     },
     {
@@ -76,9 +76,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 23020,
-      "forks": 1921,
-      "gained": 4755,
+      "stars": 23479,
+      "forks": 1977,
+      "gained": 4510,
       "descriptionZh": "开源推理引擎，将模型分布到 GPU、内存和 SSD 上，使其能在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。"
     },
     {
@@ -87,21 +87,21 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74127,
-      "forks": 7179,
-      "gained": 4166,
+      "stars": 74518,
+      "forks": 7218,
+      "gained": 4495,
       "descriptionZh": "从氛围编程到 Agent 工程——熟能生巧，让 Claude 臻于完美"
     },
     {
       "rank": 9,
-      "repo": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 274638,
-      "forks": 62749,
-      "gained": 3944,
-      "descriptionZh": "与你共同成长的 Agent"
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 7292,
+      "forks": 478,
+      "gained": 4287,
+      "descriptionZh": "由你的编码 Agent 执导，用代码生成电影级发布影片与动态设计。"
     },
     {
       "rank": 10,
@@ -109,75 +109,64 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12303,
-      "forks": 1444,
-      "gained": 3634,
+      "stars": 12485,
+      "forks": 1462,
+      "gained": 3746,
       "descriptionZh": "OpenAI 插件"
     },
     {
       "rank": 11,
-      "repo": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 95773,
-      "forks": 14653,
-      "gained": 2563,
-      "descriptionZh": "开源实时全球情报仪表盘、REST API 与 MCP server，涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险。"
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 274948,
+      "forks": 62855,
+      "gained": 3706,
+      "descriptionZh": "与你共同成长的 Agent"
     },
     {
       "rank": 12,
-      "repo": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 26119,
-      "forks": 2438,
-      "gained": 2531,
-      "descriptionZh": "在你的聊天中工作的 AI Agent——工作流、Agent、知识库、插件；支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等"
-    },
-    {
-      "rank": 13,
-      "repo": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "stars": 8025,
-      "forks": 391,
-      "gained": 2226,
-      "descriptionZh": "面向 Rust 的 GPU 加速开源 UI 框架，融合即时模式与保留模式。🚀"
-    },
-    {
-      "rank": 14,
-      "repo": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 8674,
-      "forks": 1435,
-      "gained": 2194,
-      "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
-    },
-    {
-      "rank": 15,
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7177,
-      "forks": 723,
-      "gained": 1508,
+      "stars": 7487,
+      "forks": 742,
+      "gained": 2090,
       "descriptionZh": "用于 Gemini API、SDK 及模型/Agent 交互的 Skills"
     },
     {
-      "rank": 16,
+      "rank": 13,
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 26395,
+      "forks": 2470,
+      "gained": 1952,
+      "descriptionZh": "在你的聊天中工作的 AI Agent——工作流、Agent、知识库、插件；支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等"
+    },
+    {
+      "rank": 14,
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5631,
+      "forks": 521,
+      "gained": 1662,
+      "descriptionZh": "开源、自托管的客户支持平台，单二进制部署。Intercom、Zendesk、Chatwoot 的轻量替代方案。"
+    },
+    {
+      "rank": 15,
       "repo": "shiyu-coder/Kronos",
       "url": "https://github.com/shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
-      "stars": 50316,
-      "forks": 8261,
-      "gained": 1443,
+      "stars": 50419,
+      "forks": 8272,
+      "gained": 1507,
       "descriptionZh": "Kronos：面向金融市场语言的基础模型"
     }
   ]

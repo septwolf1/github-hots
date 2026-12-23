@@ -325,5 +325,13 @@
   "6131e6f7214f940e": "面向使用 Codex、Claude、Cursor 等 AI 编程 Agent 的设计师与开发者的 Agent 技能。在 DesignCode，我教授使用 AI 工具构建应用和游戏的课程。",
   "c17a3d2566ca5b72": "高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。",
   "4812797e8453e89b": "Rune：原生 UI 框架",
-  "d281087bbd8c89f0": "Echo Show 5 第一代和第二代的开源固件：用 Alpine Linux 替代 Android，无 Alexa。本地 Home Assistant 语音卫星，自带触摸屏、设备端唤醒词、SSH 和 A/B 空中升级。"
+  "d281087bbd8c89f0": "Echo Show 5 第一代和第二代的开源固件：用 Alpine Linux 替代 Android，无 Alexa。本地 Home Assistant 语音卫星，自带触摸屏、设备端唤醒词、SSH 和 A/B 空中升级。",
+  "62ce4642091937cd": "NVIDIA Open Computer Agent (NOCA)：面向隔离目标机上桌面、浏览器和终端工作流的计算机使用 Agent 与 CLI。",
+  "2fba6893f5a82e84": "3,913+ 个可复用 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、Agent 自主选择与计划预览。含 CLI、MCP 和插件。",
+  "584f9bda697b0b9c": "实时换脸与一键视频深度伪造，仅需单张图片",
+  "26afd3ad0de656d0": "AI Agent 工具包：统一 LLM API、Agent 循环、TUI、编码 Agent CLI",
+  "923266ae9f76a639": "UI 动效 Agent，43+ 个精心制作的过渡效果库，以及契合你工作流的技能。",
+  "8e2037ed4c7a3e94": "下一代前端工具链。快！",
+  "b1df20ffb9911750": "最流行的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。",
+  "bcc8a8fc0c2f70d6": "开源 AI 视频编辑器：用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材、创作和重制任意视频。写 HTML，渲染 MP4。由 HeyGen 出品。"
 }

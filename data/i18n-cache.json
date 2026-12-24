@@ -333,5 +333,19 @@
   "923266ae9f76a639": "UI 动效 Agent，43+ 个精心制作的过渡效果库，以及契合你工作流的技能。",
   "8e2037ed4c7a3e94": "下一代前端工具链。快！",
   "b1df20ffb9911750": "最流行的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。",
-  "bcc8a8fc0c2f70d6": "开源 AI 视频编辑器：用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材、创作和重制任意视频。写 HTML，渲染 MP4。由 HeyGen 出品。"
+  "bcc8a8fc0c2f70d6": "开源 AI 视频编辑器：用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材、创作和重制任意视频。写 HTML，渲染 MP4。由 HeyGen 出品。",
+  "ba9a3d35f4c1e601": "将任意网站逆向工程为带类型的 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+  "7523c91fc62f5318": "JavaScript 3D 库。",
+  "d48ae0da1cba0139": "Go 编程语言",
+  "ce404ee070b9b25a": "使用 Python 类型提示进行数据验证",
+  "a651ca2d80adaf99": "面向现代应用与服务的开源身份与访问管理",
+  "b22960c62e991e26": "Apache Kafka - 分布式事件流平台",
+  "5d493a18f44bef9c": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用",
+  "d2baddda7e69879c": "面向 Agent、LLM 和 ML 模型的开源 AI 工程平台。MLflow 帮助各规模团队调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理模型与数据访问。",
+  "e5de4d6aad8af226": "全球最快的网站构建框架。",
+  "46358be89903204e": "MongoDB 数据库",
+  "f50b111ea5c9ccc6": "可扩展、可移植的分布式梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行",
+  "a344404bba27f554": "查找并修复 JavaScript 代码中的问题。",
+  "c73a60f986882793": "面向 Web 的极速打包工具",
+  "560eaa0c3cca75e1": "3,925+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
 }

@@ -347,5 +347,13 @@
   "f50b111ea5c9ccc6": "可扩展、可移植的分布式梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行",
   "a344404bba27f554": "查找并修复 JavaScript 代码中的问题。",
   "c73a60f986882793": "面向 Web 的极速打包工具",
-  "560eaa0c3cca75e1": "3,925+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
+  "560eaa0c3cca75e1": "3,925+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。",
+  "b33f1dc9a7a84f7b": "用于构建和复现 Gemini 模型演示的 Skills、提示词和脚本",
+  "ae2bb53ceb06e4fd": "轻量级沙箱工具，在操作系统层面为任意进程强制实施文件系统和网络限制，无需容器。",
+  "dfe1a3e2b4fb8797": "原名 Awesome ChatGPT Prompts。分享、发现并收集社区提示词。免费开源——可为组织自托管，完全保护隐私。",
+  "a9b185e8101f245a": "用 Rust 编写的安全 Python 沙箱，用于运行 AI 编写的代码。",
+  "9fd714a526c2f1b0": "最快、最轻量的 AI Gateway。Rust 核心配 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、护栏、负载均衡和日志 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "efeed052c82bc0f8": "掌控你的 Volvo。",
+  "76cfd0792f658889": "3,946+ 个可复用的 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、agent 自主选择和计划预览。提供 CLI、MCP 和插件。",
+  "050c35651bf5d560": "用知名书籍的方法解决业务、设计和代码问题。67 个 agent skills，其中 14 个为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI agent。"
 }

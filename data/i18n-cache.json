@@ -355,5 +355,13 @@
   "9fd714a526c2f1b0": "最快、最轻量的 AI Gateway。Rust 核心配 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、护栏、负载均衡和日志 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
   "efeed052c82bc0f8": "掌控你的 Volvo。",
   "76cfd0792f658889": "3,946+ 个可复用的 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、agent 自主选择和计划预览。提供 CLI、MCP 和插件。",
-  "050c35651bf5d560": "用知名书籍的方法解决业务、设计和代码问题。67 个 agent skills，其中 14 个为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI agent。"
+  "050c35651bf5d560": "用知名书籍的方法解决业务、设计和代码问题。67 个 agent skills，其中 14 个为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI agent。",
+  "3ea893e6c43e589b": "dsh-go — 把 DeepSeek 智能体框架、Claude Code、Codex、Antigravity 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
+  "8e83ac4525335574": "非官方 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，可使用你的 Mozilla 账号。",
+  "0ca0594b69092304": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊麦克风处理和唤醒词引擎，用小型 C 守护进程替代 Alexa，支持 ESPHome 或 Wyoming。通过 Music Assistant 实现多房间音乐、蓝牙音箱和智能体，无需云端。",
+  "84f7476c5e56ef3a": "将需求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，如今还能生成可在浏览器中游玩的完整游戏。",
+  "5aa5087311e79e87": "DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+  "3cc83955531b4565": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,967+ 个可复用 AI Agent 技能。AAS Core 增加本地目录发现、Agent 自主选择和计划预览。提供 CLI、MCP 和插件。",
+  "b589e3f0c52126b0": "UI 动效 Agent，包含 66+ 个精心制作的过渡效果库，以及契合你工作流的技能。",
+  "8a3c2cb5a38a62ba": "在本地运行和训练 LLM 与扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
 }

@@ -363,5 +363,11 @@
   "5aa5087311e79e87": "DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
   "3cc83955531b4565": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,967+ 个可复用 AI Agent 技能。AAS Core 增加本地目录发现、Agent 自主选择和计划预览。提供 CLI、MCP 和插件。",
   "b589e3f0c52126b0": "UI 动效 Agent，包含 66+ 个精心制作的过渡效果库，以及契合你工作流的技能。",
-  "8a3c2cb5a38a62ba": "在本地运行和训练 LLM 与扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
+  "8a3c2cb5a38a62ba": "在本地运行和训练 LLM 与扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+  "7886f4845471697c": "开源端到端平台，用于评估、观测和改进 LLM 与 AI Agent 应用。Tracing · Evals · Simulations · Datasets · Gateway · Guardrails。可自托管。Apache 2.0。",
+  "79d626c1b2c0d9f0": "Google 的运筹学工具：",
+  "84b590cbbd4f30bf": "pi 编程 Agent 的 Web UI",
+  "3f91201faa49fe21": "面向 LinkedIn 的 Claude skills。12 个 Claude Code 和 Codex skills，可在终端撰写拟人化 LinkedIn 帖子、打造吸睛评论、分析信息流并建立发布节奏。Creative Content Crafts 出品。MIT。",
+  "f4a55246a17d64a6": "将 PDF、Office 文档等复杂文档转换为 LLM 可用的 markdown/JSON，用于 Agentic 工作流。",
+  "b07a8558b612d67a": "3,978+ 个可复用 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
 }

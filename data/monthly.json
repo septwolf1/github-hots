@@ -1,6 +1,6 @@
 {
   "since": "monthly",
-  "generatedAt": "2026-12-26T05:38:18.373Z",
+  "generatedAt": "2026-12-27T05:28:41.706Z",
   "source": "https://github.com/trending?since=monthly",
   "count": 20,
   "items": [
@@ -10,9 +10,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 213795,
-      "forks": 13922,
-      "gained": 76589,
+      "stars": 215599,
+      "forks": 14066,
+      "gained": 76151,
       "descriptionZh": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一批 bot，支持桌面端、移动端和远程运行时。"
     },
     {
@@ -21,32 +21,32 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 78208,
-      "forks": 3259,
-      "gained": 47045,
+      "stars": 80389,
+      "forks": 3357,
+      "gained": 48794,
       "descriptionZh": "dsh-go — 把 DeepSeek 智能体框架、Claude Code、Codex、Antigravity 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
       "rank": 3,
-      "repo": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 112481,
-      "forks": 18525,
-      "gained": 34030,
-      "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等工具的最佳方式"
-    },
-    {
-      "rank": 4,
       "repo": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 53015,
-      "forks": 19075,
-      "gained": 32473,
+      "stars": 54106,
+      "forks": 19401,
+      "gained": 32184,
       "descriptionZh": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、发现均有证据支撑。为 Autumn-27/ARTEX 的社区延续，AGPL-3.0。"
+    },
+    {
+      "rank": 4,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 146893,
+      "forks": 15652,
+      "gained": 17967,
+      "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
     },
     {
       "rank": 5,
@@ -54,32 +54,32 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 40971,
-      "forks": 3540,
-      "gained": 18972,
+      "stars": 41107,
+      "forks": 3546,
+      "gained": 17677,
       "descriptionZh": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包——88 个技能、17 个斜杠命令、覆盖 24 类核心漏洞的 681 个已披露报告模式，外加企业身份与基础设施攻击矩阵。"
     },
     {
       "rank": 6,
-      "repo": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": null,
-      "stars": 146424,
-      "forks": 15630,
-      "gained": 17655,
-      "descriptionZh": "热门品牌设计系统 DESIGN.md 文件分析合集。放入项目即可让编码 Agent 生成匹配的 UI。"
-    },
-    {
-      "rank": 7,
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87665,
-      "forks": 7794,
-      "gained": 13118,
+      "stars": 87896,
+      "forks": 7810,
+      "gained": 12685,
       "descriptionZh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源中研究任何话题。"
+    },
+    {
+      "rank": 7,
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26953,
+      "forks": 1755,
+      "gained": 10996,
+      "descriptionZh": "生成式 UI 的开放标准"
     },
     {
       "rank": 8,
@@ -87,21 +87,21 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 44524,
-      "forks": 2929,
-      "gained": 10252,
+      "stars": 44712,
+      "forks": 2946,
+      "gained": 10371,
       "descriptionZh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 11 种 Agent。零遥测。"
     },
     {
       "rank": 9,
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 26182,
-      "forks": 1720,
-      "gained": 10163,
-      "descriptionZh": "生成式 UI 的开放标准"
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 25317,
+      "forks": 3108,
+      "gained": 8704,
+      "descriptionZh": "AutoClip｜开源版 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP 服务器，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     },
     {
       "rank": 10,
@@ -109,9 +109,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 27804,
-      "forks": 3040,
-      "gained": 8439,
+      "stars": 27982,
+      "forks": 3061,
+      "gained": 8366,
       "descriptionZh": "Cursor 插件规范与官方插件。"
     },
     {
@@ -120,9 +120,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 27169,
-      "forks": 2561,
-      "gained": 7999,
+      "stars": 27322,
+      "forks": 2579,
+      "gained": 8146,
       "descriptionZh": "在你的聊天中工作的 AI Agent——工作流、Agent、知识库、插件；支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp、Matrix 等，可集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等"
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 10067,
-      "forks": 1743,
-      "gained": 7891,
+      "stars": 10288,
+      "forks": 1780,
+      "gained": 8035,
       "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
     },
     {
@@ -142,21 +142,21 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 49943,
-      "forks": 11396,
-      "gained": 6998,
+      "stars": 50029,
+      "forks": 11422,
+      "gained": 6959,
       "descriptionZh": "免训练的语言模型修改：移除审查、抑制废话、减少谄媚等"
     },
     {
       "rank": 14,
-      "repo": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 19007,
-      "forks": 1656,
-      "gained": 6255,
-      "descriptionZh": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。"
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76214,
+      "forks": 7358,
+      "gained": 6823,
+      "descriptionZh": "从氛围编程到 Agent 工程——熟能生巧，让 Claude 臻于完美"
     },
     {
       "rank": 15,
@@ -164,9 +164,9 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 14077,
-      "forks": 1462,
-      "gained": 5758,
+      "stars": 14227,
+      "forks": 1471,
+      "gained": 5835,
       "descriptionZh": "面向使用 Codex、Claude、Cursor 等 AI 编程 Agent 的设计师与开发者的 Agent 技能。在 DesignCode，我教授使用 AI 工具构建应用和游戏的课程。"
     },
     {
@@ -175,9 +175,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 85248,
-      "forks": 7999,
-      "gained": 5206,
+      "stars": 85373,
+      "forks": 8019,
+      "gained": 5253,
       "descriptionZh": "在本地运行和训练 LLM 与扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
     },
     {
@@ -186,9 +186,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 13199,
-      "forks": 1533,
-      "gained": 4910,
+      "stars": 13285,
+      "forks": 1542,
+      "gained": 4980,
       "descriptionZh": "OpenAI 插件"
     },
     {
@@ -197,9 +197,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8240,
-      "forks": 812,
-      "gained": 3447,
+      "stars": 8339,
+      "forks": 819,
+      "gained": 3548,
       "descriptionZh": "用于 Gemini API、SDK 及模型/Agent 交互的 Skills"
     },
     {
@@ -208,9 +208,9 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 26327,
-      "forks": 2541,
-      "gained": 2440,
+      "stars": 26375,
+      "forks": 2546,
+      "gained": 2463,
       "descriptionZh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理"
     },
     {
@@ -219,9 +219,9 @@
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 4033,
-      "forks": 393,
-      "gained": 1155,
+      "stars": 4162,
+      "forks": 406,
+      "gained": 1270,
       "descriptionZh": "用知名书籍的方法解决业务、设计和代码问题。67 个 agent skills，其中 14 个为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI agent。"
     }
   ]

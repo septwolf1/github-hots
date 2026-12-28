@@ -369,5 +369,14 @@
   "84b590cbbd4f30bf": "pi 编程 Agent 的 Web UI",
   "3f91201faa49fe21": "面向 LinkedIn 的 Claude skills。12 个 Claude Code 和 Codex skills，可在终端撰写拟人化 LinkedIn 帖子、打造吸睛评论、分析信息流并建立发布节奏。Creative Content Crafts 出品。MIT。",
   "f4a55246a17d64a6": "将 PDF、Office 文档等复杂文档转换为 LLM 可用的 markdown/JSON，用于 Agentic 工作流。",
-  "b07a8558b612d67a": "3,978+ 个可复用 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
+  "b07a8558b612d67a": "3,978+ 个可复用 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、agent 自主选择与计划预览。提供 CLI、MCP 和插件。",
+  "fed457ea91e85b38": "📡 你的个人 AI 新闻雷达。更少噪音，更多信号。| 用 AI 构建你专属的新闻雷达",
+  "af025627d5a52e0f": "我们正在从零重建并开源全球软件。",
+  "58fc54ca23a7d4f2": "一个用于 GPU 加速仿真、机器人和机器学习的 Python 框架。",
+  "1382a597a22c75ce": "基于修补版 Chromium 的开源反检测指纹浏览器——为 AI Agent（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、智能体和本地运行时。",
+  "702965c53aa1274a": "基于大规模弱监督的稳健语音识别",
+  "98b1b71ec14bad38": "将 Agent 带到移动端。在云端大规模部署真实 iPhone 和 Android 设备。",
+  "4adb84ec25bfc8fd": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 4,009+ 个可复用 AI Agent 技能。AAS Core 新增本地目录发现、Agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
+  "f02006cf753a947b": "UI 动效 Agent、包含 66 个精心制作的过渡效果的库，以及契合你工作流的技能。",
+  "f42284ac318cb149": "Wan：开放且先进的大规模视频生成模型"
 }

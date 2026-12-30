@@ -380,5 +380,7 @@
   "f02006cf753a947b": "UI 动效 Agent、包含 66 个精心制作的过渡效果的库，以及契合你工作流的技能。",
   "f42284ac318cb149": "Wan：开放且先进的大规模视频生成模型",
   "98a6f2587fef77eb": "面向桌面、CLI、API 与 AI Agent（OpenClaw）的开源微信客户端替代方案 · 开源微信客户端",
-  "7acd3aaac27ef115": "4,028+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。支持 CLI、MCP 和插件。"
+  "7acd3aaac27ef115": "4,028+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。支持 CLI、MCP 和插件。",
+  "0736625fb5781cb9": "Render Anything Engine：告诉 AI 要做什么。用 TypeScript 制作视频、动态图形、3D 和游戏，基于 Solid 和 Three.js，在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。",
+  "8de7acc70aeb213d": "RAGFlow 是一个 Agent 原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。"
 }

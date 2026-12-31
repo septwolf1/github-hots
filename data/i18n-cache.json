@@ -382,5 +382,11 @@
   "98a6f2587fef77eb": "面向桌面、CLI、API 与 AI Agent（OpenClaw）的开源微信客户端替代方案 · 开源微信客户端",
   "7acd3aaac27ef115": "4,028+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。支持 CLI、MCP 和插件。",
   "0736625fb5781cb9": "Render Anything Engine：告诉 AI 要做什么。用 TypeScript 制作视频、动态图形、3D 和游戏，基于 Solid 和 Three.js，在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。",
-  "8de7acc70aeb213d": "RAGFlow 是一个 Agent 原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。"
+  "8de7acc70aeb213d": "RAGFlow 是一个 Agent 原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
+  "b32606ab735ca465": "UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等），支持 Windows、Linux、Hackintosh 及所有 EFI 可启动系统（Rust）：SEC2 scrubber -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在多数 RTX 20/30/40 与 GTX 16 系列验证。",
+  "7ede801b7b180c50": "已暂停。更新：thisnick.me/updates",
+  "668f7a1788fa6690": "VoxCPM2：无分词器 TTS，支持多语言语音生成、创意音色设计与逼真克隆",
+  "e52a02d4c2ca8865": "面向 Claude Code 和 AI Agent 的营销技能：CRO、文案写作、SEO、分析与增长工程。",
+  "f16532c2aa107d2a": "开源 AI 角色参考工作台与 ComfyUI 插件——四合一图库，含 1,000 张原创角色设定图（三视图+服装拆解）、姿势（深度）、服装与肖像，支持 GPT Image、Gemini、Qwen、豆包、PixAI 与 ComfyUI Studio（中文/EN/ไทย）",
+  "5b455295ed1f9ebd": "4,039+ 个可复用 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
 }

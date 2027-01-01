@@ -388,5 +388,11 @@
   "668f7a1788fa6690": "VoxCPM2：无分词器 TTS，支持多语言语音生成、创意音色设计与逼真克隆",
   "e52a02d4c2ca8865": "面向 Claude Code 和 AI Agent 的营销技能：CRO、文案写作、SEO、分析与增长工程。",
   "f16532c2aa107d2a": "开源 AI 角色参考工作台与 ComfyUI 插件——四合一图库，含 1,000 张原创角色设定图（三视图+服装拆解）、姿势（深度）、服装与肖像，支持 GPT Image、Gemini、Qwen、豆包、PixAI 与 ComfyUI Studio（中文/EN/ไทย）",
-  "5b455295ed1f9ebd": "4,039+ 个可复用 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。"
+  "5b455295ed1f9ebd": "4,039+ 个可复用 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。提供 CLI、MCP 和插件。",
+  "d1a2e47554939ab1": "开源长时程 SuperAgent 框架，可研究、编码与创作。借助沙箱、记忆、工具、技能、子 Agent 和消息网关，处理耗时数分钟至数小时的不同层级任务。",
+  "361acd3953ce2d97": "边思考边行动，同时看、听、说。",
+  "0277ff910320ffc3": "🕵️‍♂️ 通过用户名从 3 万个网站收集个人档案",
+  "5c215bdc969dd780": "🪓 面向后台任务、AI Agent 和持久化工作流的编排引擎",
+  "cec9e9a37e25313b": "4,077+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。支持 CLI、MCP 和插件。",
+  "0ff67dc703a0bbe8": "十六个 Claude Code 技能，无需素材即可制作短视频动画：PS2、Sims、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名和创意即可。"
 }

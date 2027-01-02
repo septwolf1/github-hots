@@ -394,5 +394,12 @@
   "0277ff910320ffc3": "🕵️‍♂️ 通过用户名从 3 万个网站收集个人档案",
   "5c215bdc969dd780": "🪓 面向后台任务、AI Agent 和持久化工作流的编排引擎",
   "cec9e9a37e25313b": "4,077+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增本地目录发现、Agent 自主选择与计划预览。支持 CLI、MCP 和插件。",
-  "0ff67dc703a0bbe8": "十六个 Claude Code 技能，无需素材即可制作短视频动画：PS2、Sims、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名和创意即可。"
+  "0ff67dc703a0bbe8": "十六个 Claude Code 技能，无需素材即可制作短视频动画：PS2、Sims、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名和创意即可。",
+  "bc5263803ade7c10": "最大的开源 React 与 Next.js 组件库，提供动画、交互和可定制组件，用于打造出色的 Web 产品与体验。为人类和 AI Agent 而构建。",
+  "860c678a52c4124a": "使用开源模型构建语音 Agent",
+  "0dc6c5fd662f95de": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据",
+  "bf713184fe348a46": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集于一个原生窗口——基于 Viva 的 Go 桌面应用，无 webview。也可通过 Docker 在浏览器中运行。",
+  "3a6dd282039862ad": "用于制作 2D 游戏素材的 Agent 技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效及可在浏览器中游玩的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。",
+  "bd7af092846bccb9": "自托管的自主渗透测试平台，具备可重放的证据包、确定性的 Go 验证器和隔离沙箱。",
+  "06c5627569035d73": "4,098+ 个可复用的 AI Agent 技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加本地目录发现、Agent 自主选择和计划预览。提供 CLI、MCP 和插件。"
 }
